@@ -1,0 +1,422 @@
+CLUSTER_ID	CLUSTER_SIZE	PROTEIN_FUNCTION	Unnamed: 3	Unnamed: 4	Unnamed: 5	Unnamed: 6
+2	25	16S rRNA (guanine(527)-N(7))-methyltransferase (EC 2.1.1.170)				
+2	25	2-oxoglutarate reductase (EC 1.1.1.399)				
+2	25	2-polyprenyl-6-hydroxyphenyl methylase (EC 2.1.1.222)				
+2	25	3-demethylubiquinol 3-O-methyltransferase (EC 2.1.1.64)				
+2	25	3-demethylubiquinol 3-O-methyltransferase (EC 2.1.1.64) @ 2-polyprenyl-6-hydroxyphenyl methylase (EC 2.1.1.222)				
+2	25	Chromosomal replication initiator protein DnaA				
+2	25	Chromosome (plasmid) partitioning protein ParA				
+2	25	Chromosome (plasmid) partitioning protein ParB				
+2	25	Chromosome (plasmid) partitioning protein ParB-2				
+2	25	DNA gyrase subunit A (EC 5.6.2.2)				
+2	25	DNA gyrase subunit B (EC 5.6.2.2)				
+2	25	DNA polymerase III beta subunit, sliding clamp				
+2	25	DNA recombination and repair protein RecF				
+2	25	Inner membrane protein translocase and chaperone YidC, long form				
+2	25	Inner membrane protein translocase and chaperone YidC, short form OxaI-like				
+2	25	LSU ribosomal protein L34p				
+2	25	Membrane protein insertion efficiency factor YidD				
+2	25	N-acetylmuramic acid 6-phosphate phosphatase (EC 3.1.3.105)				
+2	25	Phosphoglycerate dehydrogenase (EC 1.1.1.95)				
+2	25	Phosphoglycerate dehydrogenase (EC 1.1.1.95) @ 2-oxoglutarate reductase (EC 1.1.1.399)				
+2	25	Phosphoserine aminotransferase (EC 2.6.1.52)				
+2	25	Ribonuclease P protein component (EC 3.1.26.5)				
+2	25	Serine--glyoxylate aminotransferase (EC 2.6.1.45)				
+3	23	ClpXP protease specificity-enhancing factor SspB				
+3	23	Copper metallochaperone PcuC inserts Cu(I) into CoxB				
+3	23	Cytochrome bc complex, cytochrome b subunit PetD type				
+3	23	Cytochrome bc complex, cytochrome b subunit b6/QcrB type (EC 7.1.1.8)				
+3	23	Cytochrome bc complex, cytochrome b subunit b6/QcrB type (EC 7.1.1.8) / Cytochrome bc complex, cytochrome b subunit PetD type				
+3	23	Cytochrome bc complex, cytochrome c1 subunit				
+3	23	Cytochrome bc complex, diheme cytochrome c subunit QcrC type				
+3	23	Cytochrome bc complex, iron-sulfur subunit QcrA (EC 7.1.1.8)				
+3	23	Cytochrome bo(3) ubiquinol oxidase (H(+)-transporting), subunit 1 (EC 7.1.1.3)				
+3	23	Cytochrome bo(3) ubiquinol oxidase (H(+)-transporting), subunit 2 (EC 7.1.1.3)				
+3	23	Cytochrome bo(3) ubiquinol oxidase subunit 3				
+3	23	Cytochrome bo(3) ubiquinol oxidase subunit 4				
+3	23	Cytochrome c oxidase polypeptide I (EC 7.1.1.9)				
+3	23	Cytochrome c oxidase polypeptide II (EC 7.1.1.9)				
+3	23	Cytochrome c oxidase polypeptide III (EC 7.1.1.9)				
+3	23	Cytochrome c oxidase polypeptide III, CoxP (EC 7.1.1.9)				
+3	23	Cytochrome c oxidase polypeptide IV (EC 7.1.1.9)				
+3	23	Cytochrome oxidase biogenesis protein Cox11-CtaG, copper delivery to Cox1				
+3	23	Cytochrome oxidase biogenesis protein ScoI involved in Cu(I) insertion into CoxB				
+3	23	Cytochrome oxidase locus protein CoxF				
+3	23	Heme A synthase, cytochrome oxidase biogenesis protein Cox15-CtaA				
+4	15	3-hydroxyacyl-CoA dehydrogenase (EC 1.1.1.35)				
+4	15	3-hydroxybutyryl-CoA dehydrogenase (EC 1.1.1.157)				
+4	15	3-hydroxybutyryl-CoA epimerase (EC 5.1.2.3)				
+4	15	3-ketoacyl-CoA thiolase (EC 2.3.1.16)				
+4	15	3-ketoacyl-CoA thiolase (EC 2.3.1.16) @ Acetyl-CoA C-acyltransferase (EC 2.3.1.9)				
+4	15	Acetoacetyl-CoA reductase (EC 1.1.1.36)				
+4	15	Acetyl-CoA C-acyltransferase (EC 2.3.1.9)				
+4	15	Delta(3)-Delta(2)-enoyl-CoA isomerase (EC 5.3.3.8)				
+4	15	Enoyl-CoA hydratase (EC 4.2.1.17)				
+4	15	Enoyl-CoA hydratase (EC 4.2.1.17) @ 3-hydroxybutyryl-CoA epimerase (EC 5.1.2.3) / 3-hydroxyacyl-CoA dehydrogenase (EC 1.1.1.35)				
+4	15	Enoyl-CoA hydratase (EC 4.2.1.17) @ 3-hydroxybutyryl-CoA epimerase (EC 5.1.2.3) @ Delta(3)-Delta(2)-enoyl-CoA isomerase (EC 5.3.3.8) / 3-hydroxyacyl-CoA dehydrogenase (EC 1.1.1.35)				
+4	15	Enoyl-CoA hydratase [isoleucine degradation] (EC 4.2.1.17)				
+4	15	Enoyl-CoA hydratase [isoleucine degradation] (EC 4.2.1.17) @ 3-hydroxybutyryl-CoA epimerase (EC 5.1.2.3) / 3-hydroxyacyl-CoA dehydrogenase (EC 1.1.1.35)				
+5	15	Copper(I) chaperone CopZ				
+5	15	Cu(+)-exporting P-type ATPase (EC 7.2.2.8)				
+5	15	Cu(2+)-exporting P-type ATPase (EC 7.2.2.9)				
+5	15	Cytochrome c oxidase (cbb3-type) subunit CcoN (EC 7.1.1.9)				
+5	15	Cytochrome c oxidase (cbb3-type) subunit CcoO (EC 7.1.1.9)				
+5	15	Cytochrome c oxidase (cbb3-type) subunit CcoP (EC 7.1.1.9)				
+5	15	Cytochrome c oxidase (cbb3-type) subunit CcoQ (EC 7.1.1.9)				
+5	15	Cytochrome cbb3 oxidase maturation protein CcoH				
+5	15	Pb2+/Cd2+/Zn2+/Hg2+-exporting P-type ATPase (EC 7.2.2.12)(EC 7.2.2.21)				
+5	15	Pb2+/Cd2+/Zn2+/Hg2+-exporting P-type ATPase (EC 7.2.2.12)(EC 7.2.2.21); Cu(2+)-exporting P-type ATPase (EC 7.2.2.9)				
+5	15	Repressor CsoR of the copZA operon				
+5	15	Type cbb3 cytochrome oxidase biogenesis protein CcoG, involved in Cu oxidation				
+5	15	Type cbb3 cytochrome oxidase biogenesis protein CcoI				
+6	13	CRISPR-associated RecB family exonuclease Cas4				
+6	13	CRISPR-associated endonuclease Cas1				
+6	13	CRISPR-associated endonuclease Cas9				
+6	13	CRISPR-associated helicase Cas3				
+6	13	CRISPR-associated protein Cas2				
+6	13	CRISPR-associated protein Cas5				
+6	13	CRISPR-associated protein Cas5e				
+6	13	CRISPR-associated protein Cas8b/Csd1				
+6	13	CRISPR-associated protein Csd2/Csh2				
+6	13	CRISPR-associated protein Cse1				
+6	13	CRISPR-associated protein Cse2				
+7	12	General secretion pathway protein C				
+7	12	General secretion pathway protein D				
+7	12	General secretion pathway protein E				
+7	12	General secretion pathway protein F				
+7	12	General secretion pathway protein G				
+7	12	General secretion pathway protein H				
+7	12	General secretion pathway protein I				
+7	12	General secretion pathway protein J				
+7	12	General secretion pathway protein K				
+7	12	General secretion pathway protein L				
+8	10	Conjugative transfer protein TrbB				
+8	10	Conjugative transfer protein TrbC				
+8	10	Conjugative transfer protein TrbD				
+8	10	Conjugative transfer protein TrbE				
+8	10	Conjugative transfer protein TrbF				
+8	10	Conjugative transfer protein TrbG				
+8	10	Conjugative transfer protein TrbI				
+8	10	Conjugative transfer protein TrbJ				
+9	10	Cyclic pyranopterin monophosphate synthase (EC 4.6.1.17)				
+9	10	GTP 3',8-cyclase (EC 4.1.99.22)				
+9	10	Molybdenum cofactor biosynthesis protein MoaB				
+9	10	Molybdenum cofactor guanylyltransferase (EC 2.7.7.77)				
+9	10	Molybdopterin adenylyltransferase (EC 2.7.7.75)				
+9	10	Molybdopterin molybdenumtransferase (EC 2.10.1.1)				
+9	10	Molybdopterin synthase catalytic subunit MoaE (EC 2.8.1.12)				
+9	10	Molybdopterin synthase sulfur carrier subunit				
+10	10	Dipeptide ABC transporter (EC 7.4.2.9), ATP-binding protein DppD				
+10	10	Dipeptide ABC transporter (EC 7.4.2.9), ATP-binding protein DppF				
+10	10	Dipeptide ABC transporter (EC 7.4.2.9), permease protein DppB				
+10	10	Dipeptide ABC transporter (EC 7.4.2.9), permease protein DppC				
+10	10	Dipeptide ABC transporter (EC 7.4.2.9), substrate-binding protein DppA				
+10	10	Oligopeptide ABC transporter (EC 7.4.2.6), ATP-binding protein OppD				
+10	10	Oligopeptide ABC transporter (EC 7.4.2.6), ATP-binding protein OppF				
+10	10	Oligopeptide ABC transporter (EC 7.4.2.6), permease protein OppB				
+11	9	ABC transporter involved in cytochrome c biogenesis, ATPase component CcmA				
+11	9	ABC transporter involved in cytochrome c biogenesis, CcmB subunit				
+11	9	Class I apocytochrome chaperone CcmI				
+11	9	Cytochrome c heme lyase subunit CcmF				
+11	9	Cytochrome c heme lyase subunit CcmH				
+11	9	Cytochrome c-type biogenesis protein CcmE, heme chaperone				
+11	9	Heme exporter protein CcmC				
+12	9	Adenosylcobinamide kinase (EC 2.7.1.156)				
+12	9	Adenosylcobinamide kinase (EC 2.7.1.156) / Adenosylcobinamide-phosphate guanylyltransferase (EC 2.7.7.62)				
+12	9	Adenosylcobinamide-phosphate guanylyltransferase (EC 2.7.7.62)				
+12	9	Adenosylcobinamide-phosphate synthase (EC 6.3.1.10)				
+12	9	Adenosylcobyric acid synthase (glutamine-hydrolyzing) (EC 6.3.5.10)				
+12	9	Cobalamin synthase (EC 2.7.8.26)				
+12	9	L-threonine 3-O-phosphate decarboxylase (EC 4.1.1.81)				
+13	9	FAD:protein FMN transferase (EC 2.7.1.180)				
+13	9	FAD:protein FMN transferase (EC 2.7.1.180) @ FAD:protein FMN transferase (EC 2.7.1.180), NqrBC-associated				
+13	9	FAD:protein FMN transferase (EC 2.7.1.180), NqrBC-associated				
+13	9	NADH:ubiquinone reductase (Na(+)-transporting), subunit A (EC 7.2.1.1)				
+13	9	NADH:ubiquinone reductase (Na(+)-transporting), subunit B (EC 7.2.1.1)				
+13	9	NADH:ubiquinone reductase (Na(+)-transporting), subunit C (EC 7.2.1.1)				
+13	9	NADH:ubiquinone reductase (Na(+)-transporting), subunit D (EC 7.2.1.1)				
+14	9	V-type H+-transporting ATPase subunit A (EC 7.1.2.2)				
+14	9	V-type H+-transporting ATPase subunit B (EC 7.1.2.2)				
+14	9	V-type H+-transporting ATPase subunit C (EC 7.1.2.2)				
+14	9	V-type H+-transporting ATPase subunit D (EC 7.1.2.2)				
+14	9	V-type H+-transporting ATPase subunit E (EC 7.1.2.2)				
+14	9	V-type H+-transporting ATPase subunit F (EC 7.1.2.2)				
+14	9	V-type H+-transporting ATPase subunit H (EC 7.1.2.2)				
+15	8	2-methoxy-6-polyprenyl-1,4-benzoquinol methylase (EC 2.1.1.201)				
+15	8	2-methoxy-6-polyprenyl-1,4-benzoquinol methylase (EC 2.1.1.201) @ Demethylmenaquinone methyltransferase (EC 2.1.1.163)				
+15	8	Demethylmenaquinone methyltransferase (EC 2.1.1.163)				
+15	8	Twin-arginine translocation protein TatA				
+15	8	Twin-arginine translocation protein TatB				
+15	8	Twin-arginine translocation protein TatC				
+16	8	2-succinyl-5-enolpyruvyl-6-hydroxy-3-cyclohexene-1-carboxylic-acid synthase (EC 2.2.1.9)				
+16	8	2-succinyl-6-hydroxy-2,4-cyclohexadiene-1-carboxylate synthase (EC 4.2.99.20)				
+16	8	Isochorismate synthase (EC 5.4.4.2)				
+16	8	Isochorismate synthase (EC 5.4.4.2) @ Isochorismate synthase (EC 5.4.4.2), menaquinone-specific				
+16	8	Isochorismate synthase (EC 5.4.4.2), menaquinone-specific				
+16	8	Naphthoate synthase (EC 4.1.3.36)				
+17	8	ATP-dependent Clp protease ATP-binding subunit ClpX				
+17	8	ATP-dependent Clp protease proteolytic subunit ClpP (EC 3.4.21.92)				
+17	8	ATP-dependent protease La (EC 3.4.21.53) Type I				
+17	8	Cytochrome c4				
+17	8	DNA-binding protein HU-beta				
+17	8	GTP-binding protein EngB				
+18	8	Cyclic-di-AMP phosphodiesterase PgpH				
+18	8	Diacylglycerol kinase (ATP) (EC 2.7.1.107)				
+18	8	Magnesium and cobalt efflux protein CorC				
+18	8	Metal-dependent hydrolase YbeY, involved in rRNA and/or ribosome maturation and assembly				
+18	8	PhoH-like protein, PhoL				
+18	8	Sporulation protein YqfC				
+19	8	DNA-binding response regulator KdpE				
+19	8	K(+) P-type transporter, chain A (EC 7.2.2.6)				
+19	8	K(+) P-type transporter, chain B (EC 7.2.2.6)				
+19	8	K(+) P-type transporter, chain C (EC 7.2.2.6)				
+19	8	K(+) P-type transporter, chain F (EC 7.2.2.6)				
+19	8	Osmosensitive K+ channel KdpD, histidine kinase				
+20	8	Na(+) H(+) antiporter subunit A				
+20	8	Na(+) H(+) antiporter subunit A / Na(+) H(+) antiporter subunit B				
+20	8	Na(+) H(+) antiporter subunit B				
+20	8	Na(+) H(+) antiporter subunit C				
+20	8	Na(+) H(+) antiporter subunit D				
+20	8	Na(+) H(+) antiporter subunit E				
+21	8	Phosphonates utilization ATP-binding protein PhnK				
+21	8	Transcriptional regulator PhnF, HutC family				
+21	8	alpha-D-ribose 1-methylphosphonate 5-phosphate C-P lyase (EC 4.7.1.1)				
+21	8	alpha-D-ribose 1-methylphosphonate 5-triphosphate diphosphatase (EC 3.6.1.63)				
+21	8	alpha-D-ribose 1-methylphosphonate 5-triphosphate synthase subunit PhnG (EC 2.7.8.37)				
+21	8	alpha-D-ribose 1-methylphosphonate 5-triphosphate synthase subunit PhnH (EC 2.7.8.37)				
+22	8	Stage III sporulation protein AA (SpoIIIAA)				
+22	8	Stage III sporulation protein AB (SpoIIIAB)				
+22	8	Stage III sporulation protein AC (SpoIIIAC)				
+22	8	Stage III sporulation protein AD (SpoIIIAD)				
+22	8	Stage III sporulation protein AE (SpoIIIAE)				
+22	8	Stage III sporulation protein AF (SpoIIIAF)				
+23	7	3-hydroxy-3-isohexenylglutaryl-CoA lyase (EC 4.1.3.26)				
+23	7	Hydroxymethylglutaryl-CoA lyase (EC 4.1.3.4)				
+23	7	Hydroxymethylglutaryl-CoA lyase (EC 4.1.3.4) @ 3-hydroxy-3-isohexenylglutaryl-CoA lyase (EC 4.1.3.26)				
+23	7	Isovaleryl-CoA dehydrogenase (EC 1.3.8.4)				
+23	7	Methylcrotonoyl-CoA carboxylase, biotin-containing subunit (EC 6.4.1.4)				
+24	7	3-hydroxyacyl-[acyl-carrier-protein] dehydratase, FabA form (EC 4.2.1.59)				
+24	7	3-hydroxyacyl-[acyl-carrier-protein] dehydratase, FabA form (EC 4.2.1.59) @ trans-2-decenoyl-[acyl-carrier-protein] isomerase (EC 5.3.3.14)				
+24	7	3-oxoacyl-[acyl-carrier-protein] synthase, KASI (EC 2.3.1.41)				
+24	7	FAD-dependent cmnm(5)s(2)U34 oxidoreductase				
+24	7	tRNA 5-(aminomethyl)-2-thiouridylate-methyltransferase (EC 2.1.1.61)				
+25	7	Anti-sigma-E factor RseA				
+25	7	L-aspartate oxidase (EC 1.4.3.16)				
+25	7	Quinolinate phosphoribosyltransferase [decarboxylating] (EC 2.4.2.19)				
+25	7	Quinolinate synthetase (EC 2.5.1.72)				
+25	7	RNA polymerase sigma factor RpoE				
+26	7	Phage HNH endonuclease				
+26	7	Phage head, head-tail joining protein W				
+26	7	Phage head, portal protein B				
+26	7	Phage head, terminase subunit Nu1				
+26	7	Phage portal (connector) protein				
+27	7	Phosphate ABC transporter, ATP-binding protein PstB				
+27	7	Phosphate ABC transporter, permease protein PstA				
+27	7	Phosphate ABC transporter, permease protein PstC				
+27	7	Phosphate ABC transporter, substrate-binding protein PstS				
+27	7	Phosphate regulon sensor protein PhoR (SphS) (EC 2.7.13.3)				
+28	7	Urease accessory protein UreD				
+28	7	Urease accessory protein UreE				
+28	7	Urease accessory protein UreF				
+28	7	Urease alpha subunit (EC 3.5.1.5)				
+28	7	Urease beta subunit (EC 3.5.1.5)				
+29	6	1-phosphofructokinase (EC 2.7.1.56)				
+29	6	PTS system, fructose-specific IIA component (EC 2.7.1.202)				
+29	6	PTS system, fructose-specific IIA component (EC 2.7.1.202) / PTS system, fructose-specific IIB component (EC 2.7.1.202) / PTS system, fructose-specific IIC component				
+29	6	PTS system, fructose-specific IIB component (EC 2.7.1.202)				
+30	6	ATP-dependent Clp protease, ATP-binding subunit ClpC				
+30	6	DNA integrity scanning protein DisA, has diadenylate cyclase activity (EC 2.7.7.85)				
+30	6	DNA repair protein RadA				
+30	6	Protein-arginine kinase McsB (EC 2.7.14.1)				
+31	6	Cobalt-precorrin 5A hydrolase (EC 3.7.1.12)				
+31	6	Cobalt-precorrin-2 C(20)-methyltransferase (EC 2.1.1.151)				
+31	6	Cobalt-precorrin-3 C(17)-methyltransferase (EC 2.1.1.272)				
+31	6	Cobalt-precorrin-4 C(11)-methyltransferase (EC 2.1.1.271)				
+32	6	Cytochrome c-type protein NapC				
+32	6	Ferredoxin-type protein NapG (periplasmic nitrate reductase)				
+32	6	Nitrate reductase (cytochrome) (EC 1.9.6.1)				
+32	6	Nitrate reductase cytochrome c550-type subunit				
+33	6	D-ribose pyranase (EC 5.4.99.62)				
+33	6	Ribokinase (EC 2.7.1.15)				
+33	6	Ribose ABC transporter, ATP-binding protein RbsA				
+33	6	Ribose ABC transporter, permease protein RbsC				
+34	6	Dehydrogenase molybdenum cofactor insertion protein, XdhC/CoxF family				
+34	6	Molybdenum cofactor cytidylyltransferase (EC 2.7.7.76)				
+34	6	Xanthine dehydrogenase, FAD-binding subunit (EC 1.17.1.4)				
+34	6	Xanthine dehydrogenase, iron-sulfur subunit (EC 1.17.1.4)				
+35	6	Flp pilus assembly ATPase TadA				
+35	6	Flp pilus assembly protein TadB				
+35	6	Flp pilus assembly protein TadC				
+35	6	Flp pilus assembly protein, ATPase CpaE				
+36	6	Fumarate hydratase class I, alpha region (EC 4.2.1.2)				
+36	6	Fumarate hydratase class I, alpha region (EC 4.2.1.2); L(+)-tartrate dehydratase alpha subunit (EC 4.2.1.32)				
+36	6	Fumarate hydratase class I, beta region (EC 4.2.1.2)				
+36	6	Fumarate hydratase class I, beta region (EC 4.2.1.2); L(+)-tartrate dehydratase beta subunit (EC 4.2.1.32)				
+37	6	Glycerol ABC transporter, ATP-binding protein GlpS				
+37	6	Glycerol ABC transporter, ATP-binding protein GlpT				
+37	6	Glycerol ABC transporter, permease protein GlpP				
+37	6	Glycerol ABC transporter, permease protein GlpQ				
+38	6	Nitrogenase (molybdenum-iron) alpha chain (EC 1.18.6.1)				
+38	6	Nitrogenase (molybdenum-iron) beta chain (EC 1.18.6.1)				
+38	6	Nitrogenase (molybdenum-iron) reductase and maturation protein NifH				
+38	6	Nitrogenase FeMo-cofactor carrier protein NifX				
+39	6	Phage shock protein A				
+39	6	Phage shock protein A @ Suppressor of sigma54-dependent transcription, PspA-like				
+39	6	Phage shock protein B				
+39	6	Phage shock protein C				
+40	6	Type IV fimbrial biogenesis protein FimT				
+40	6	Type IV fimbrial biogenesis protein PilV				
+40	6	Type IV fimbrial biogenesis protein PilW				
+40	6	Type IV fimbrial biogenesis protein PilX				
+41	6	[NiFe] hydrogenase metallocenter assembly protein HypC				
+41	6	[NiFe] hydrogenase metallocenter assembly protein HypD				
+41	6	[NiFe] hydrogenase metallocenter assembly protein HypE				
+41	6	[NiFe] hydrogenase metallocenter assembly protein HypF (carbamoyl-HypE synthetase)				
+42	5	1,2-phenylacetyl-CoA epoxidase, subunit A (EC 1.14.13.149)				
+42	5	1,2-phenylacetyl-CoA epoxidase, subunit B (EC 1.14.13.149)				
+42	5	1,2-phenylacetyl-CoA epoxidase, subunit C (EC 1.14.13.149)				
+43	5	2-dehydro-3-deoxygluconokinase (EC 2.7.1.45)				
+43	5	2-dehydro-3-deoxyphosphogluconate aldolase (EC 4.1.2.14)				
+43	5	4-hydroxy-2-oxoglutarate aldolase (EC 4.1.3.16)				
+44	5	2-keto-3-deoxy-D-arabino-heptulosonate-7-phosphate synthase I alpha (EC 2.5.1.54)				
+44	5	Biosynthetic aromatic amino acid aminotransferase beta (EC 2.6.1.57)				
+44	5	Chorismate mutase I (EC 5.4.99.5)				
+45	5	2-oxoglutarate:ferredoxin oxidoreductase, alpha subunit (EC 1.2.7.3)				
+45	5	2-oxoglutarate:ferredoxin oxidoreductase, beta subunit (EC 1.2.7.3)				
+45	5	2-oxoglutarate:ferredoxin oxidoreductase, delta subunit ferredoxin-like 4Fe-4S binding protein				
+46	5	3-hydroxyacyl-CoA dehydrogenase, fadNAE operon (EC 1.1.1.35)				
+46	5	3-hydroxyacyl-CoA dehydrogenase, fadNAE operon (EC 1.1.1.35) / Enoyl-CoA hydratase [fadNAE operon] (EC 4.2.1.17)				
+46	5	3-ketoacyl-CoA thiolase, fadNAE operon (EC 2.3.1.16)				
+47	5	ABC transporter, substrate-binding protein or sensor protein SapA				
+47	5	Putrescine efflux ABC transporter, ATP-binding protein SapD				
+47	5	Putrescine efflux ABC transporter, ATP-binding protein SapF				
+48	5	Acetolactate synthase large subunit (EC 2.2.1.6)				
+48	5	Acetolactate synthase small subunit (EC 2.2.1.6)				
+48	5	Branched-chain amino acid aminotransferase (EC 2.6.1.42)				
+49	5	Adenylyl-sulfate reductase (thioredoxin) (EC 1.8.4.10)				
+49	5	Adenylylsulfate kinase (EC 2.7.1.25)				
+49	5	Sulfate adenylyltransferase subunit 1 (EC 2.7.7.4)				
+50	5	Aerobic glycerol-3-phosphate dehydrogenase (EC 1.1.5.3)				
+50	5	Glycerol kinase (EC 2.7.1.30)				
+50	5	Glycerol uptake facilitator protein, GlpF family				
+51	5	Aerotolerance protein BatA				
+51	5	Aerotolerance protein BatB				
+51	5	Aerotolerance protein BatB / Aerotolerance protein BatC				
+52	5	Aldose 1-epimerase (EC 5.1.3.3)				
+52	5	Aminotransferase, DegT/DnrJ/EryC1/StrS family				
+52	5	Galactokinase (EC 2.7.1.6)				
+53	5	Aminomethyltransferase (glycine cleavage system T protein) (EC 2.1.2.10)				
+53	5	Glycine cleavage system H protein				
+53	5	Glycine dehydrogenase (aminomethyl-transferring) (glycine cleavage system P protein) (EC 1.4.4.2)				
+54	5	AttE component of AttEFGH ABC transport system				
+54	5	AttF component of AttEFGH ABC transport system				
+54	5	AttF component of AttEFGH ABC transport system / AttG component of AttEFGH ABC transport system				
+55	5	CRISPR system single-strand-specific deoxyribonuclease Cas10/Csm1				
+55	5	CRISPR-associated protein Csm2				
+55	5	CRISPR-associated protein Csm3				
+56	5	Coenzyme PQQ synthesis protein B				
+56	5	Coenzyme PQQ synthesis protein D				
+56	5	Coenzyme PQQ synthesis protein E				
+57	5	Efflux transport system, outer membrane factor (OMF) lipoprotein				
+57	5	Macrolide export ATP-binding/permease protein MacB				
+57	5	Macrolide-specific efflux protein MacA				
+58	5	Formate dehydrogenase O alpha subunit (EC 1.17.1.9)				
+58	5	Formate dehydrogenase O alpha subunit (EC 1.17.1.9) @ Selenocysteine-containing				
+58	5	Formate dehydrogenase O beta subunit (EC 1.17.1.9)				
+59	5	Formimidoylglutamate deiminase (EC 3.5.3.13)				
+59	5	Formiminoglutamase (EC 3.5.3.8)				
+59	5	Histidine ammonia-lyase (EC 4.3.1.3)				
+60	5	L-glutamate gamma-semialdehyde dehydrogenase (EC 1.2.1.88)				
+60	5	Proline dehydrogenase (EC 1.5.5.2)				
+60	5	Proline/sodium symporter PutP				
+61	5	L-rhamnose isomerase (EC 5.3.1.14)				
+61	5	Lactaldehyde dehydrogenase (EC 1.2.1.22)				
+61	5	Rhamnulokinase (EC 2.7.1.5)				
+62	5	Nickel ECF transporter, ATPase component of energizing module NikO				
+62	5	Nickel ECF transporter, additional substrate-specific protein NikN				
+62	5	Nickel ECF transporter, substrate-binding protein NikM				
+63	5	Nitrate/nitrite transporter NarK				
+63	5	Respiratory nitrate reductase (quinone) alpha subunit (EC 1.7.5.1)				
+63	5	Respiratory nitrate reductase (quinone) beta subunit (EC 1.7.5.1)				
+64	5	PTS system, mannose-specific IIA component (EC 2.7.1.191)				
+64	5	PTS system, mannose-specific IIA component (EC 2.7.1.191) / PTS system, mannose-specific IIB component (EC 2.7.1.191)				
+64	5	PTS system, mannose-specific IIB component (EC 2.7.1.191)				
+65	5	PTS system, sorbitol-specific IIA component (EC 2.7.1.198)				
+65	5	PTS system, sorbitol-specific IIB component (EC 2.7.1.198)				
+65	5	PTS system, sorbitol-specific IIB component (EC 2.7.1.198) / PTS system, sorbitol-specific IIC component 2				
+66	5	PTS system, sucrose-specific IIB component (EC 2.7.1.211)				
+66	5	PTS system, sucrose-specific IIC component				
+66	5	beta-fructofuranosidase (EC 3.2.1.26)				
+67	5	Sulfate/thiosulfate ABC transporter (EC 7.3.2.3), ATP-binding protein CysA				
+67	5	Sulfate/thiosulfate ABC transporter (EC 7.3.2.3), permease protein CysT				
+67	5	Sulfate/thiosulfate ABC transporter (EC 7.3.2.3), permease protein CysW				
+68	5	Tricarboxylate transport sensor protein TctE => Citrate response regulator CitA				
+68	5	Tricarboxylate transport transcriptional regulator TctD => Citrate response regulator CitB				
+68	5	Tripartite tricarboxylate transporter TctA family				
+69	5	Urea ABC transporter, ATPase protein UrtD				
+69	5	Urea ABC transporter, ATPase protein UrtE				
+69	5	Urea ABC transporter, permease protein UrtB				
+70	4	1,2-diacylglycerol 3-alpha-glucosyltransferase (EC 2.4.1.337)				
+70	4	1,2-diacylglycerol 3-alpha-glucosyltransferase (EC 2.4.1.337) @ 1,2-diacylglycerol 3-alpha-glucuronosyltransferase				
+71	4	2-dehydro-3-deoxy-D-gluconate 5-dehydrogenase (EC 1.1.1.127)				
+71	4	2-dehydro-3-deoxy-D-gluconate 5-dehydrogenase (EC 1.1.1.127) @ 2-deoxy-D-gluconate 3-dehydrogenase (EC 1.1.1.125)				
+72	4	4-hydroxy-2-oxovalerate aldolase (EC 4.1.3.39)				
+72	4	Acetaldehyde dehydrogenase (acetylating) (EC 1.2.1.10)				
+73	4	6-phospho-beta-glucosidase (EC 3.2.1.86)				
+73	4	PTS system, cellobiose-specific IIA component (EC 2.7.1.205)				
+74	4	6-phosphogluconolactonase (EC 3.1.1.31)				
+74	4	Glucose-6-phosphate dehydrogenase (NADP(+)) (EC 1.1.1.49)				
+75	4	ABC-type efflux pump membrane fusion component YbhG				
+75	4	ABC-type efflux pump permease component YbhR				
+76	4	ATP-dependent hsl protease ATP-binding subunit HslU				
+76	4	ATP-dependent protease subunit HslV (EC 3.4.25.2)				
+77	4	ATP:Cob(I)alamin adenosyltransferase (EC 2.5.1.17)				
+77	4	ATP:Cob(I)alamin adenosyltransferase (EC 2.5.1.17) @ ATP:Cob(I)alamin adenosyltransferase (EC 2.5.1.17), cobalamin synthesis				
+78	4	All-trans-octaprenyl-diphosphate synthase (EC 2.5.1.90)				
+78	4	GTP-binding protein Obg				
+79	4	Apocytochrome c disulfide reductase CcsX (= ResA)				
+79	4	Cytochrome c biogenesis protein CcsA (= ResC)				
+80	4	Arginine N-succinyltransferase (EC 2.3.1.109)				
+80	4	Succinylarginine dihydrolase (EC 3.5.3.23)				
+81	4	Bacteriocin/lantibiotic efflux ABC transporter, permease-like protein				
+81	4	Bacteriocin/lantibiotic efflux ABC transporter, permease/ATP-binding protein				
+82	4	Cobalt ECF transporter, ATPase component of energizing module CbiO				
+82	4	Cobalt ECF transporter, additional substrate-binding protein CbiN				
+83	4	DNA-3-methyladenine glycosylase II (EC 3.2.2.21)				
+83	4	Methylated-DNA--[protein]-cysteine S-methyltransferase (EC 2.1.1.63)				
+84	4	FeoA-like protein CKL_1603				
+84	4	Ferrous iron transporter FeoB				
+85	4	Flagellar biosynthesis protein FliS				
+85	4	Flagellar biosynthesis protein FliT				
+86	4	Flp pilus assembly prepilin peptidase TadV				
+86	4	Flp pilus assembly protein RcpC				
+87	4	Fumarate reductase (quinol), flavoprotein subunit (EC 1.3.5.1)				
+87	4	Fumarate reductase subunit C				
+88	4	Glucose-1-phosphate adenylyltransferase (EC 2.7.7.27)				
+88	4	Glucose-1-phosphate adenylyltransferase subunit GlgD (not catalytic)				
+89	4	Glucose-1-phosphate thymidylyltransferase (EC 2.7.7.24)				
+89	4	dTDP-4-dehydrorhamnose 3,5-epimerase (EC 5.1.3.13)				
+90	4	Glutaredoxin-like protein NrdH, associated with reduction of ribonucleotide reductase class Ib				
+90	4	Ribonucleotide reductase, class Ib (aerobic), alpha subunit (EC 1.17.4.1)				
+91	4	Glycerol-3-phosphate ABC transporter (EC 7.6.2.10), ATP-binding protein UgpC				
+91	4	Glycerol-3-phosphate ABC transporter (EC 7.6.2.10), permease protein UgpA				
+92	4	Hemin ABC transporter, ATP-binding protein HmuV/HemV/ChuV/HutD				
+92	4	Hemin ABC transporter, permease protein HmuU/HemU/ChuU/HutC				
+93	4	IncF plasmid conjugative transfer pilus assembly protein TraB				
+93	4	IncF plasmid conjugative transfer pilus assembly protein TraE				
+94	4	L-arabinose isomerase (EC 5.3.1.4)				
+94	4	L-ribulose-5-phosphate 3-epimerase (EC 5.1.3.22)				
+95	4	L-serine dehydratase, alpha subunit (EC 4.3.1.17)				
+95	4	L-serine dehydratase, beta subunit (EC 4.3.1.17)				
+96	4	LSU rRNA pseudouridine(2605) synthase (EC 5.4.99.22)				
+96	4	Segregation and condensation protein A				
+97	4	Lipoprotein releasing system transmembrane protein LolC				
+97	4	Lipoprotein releasing system transmembrane protein LolC/LolE				
+98	4	MCE-family lipoprotein MceE				
+98	4	MCE-family protein MceC				
+99	4	Mannose-1-phosphate guanylyltransferase (EC 2.7.7.13)				
+99	4	Mannose-1-phosphate guanylyltransferase (EC 2.7.7.13) / Mannose-6-phosphate isomerase (EC 5.3.1.8)				
+100	4	MotA/TolQ/ExbB proton channel family protein				
+100	4	Ton complex ExbB subunit				
+101	4	Nitrate ABC transporter (EC 7.3.2.4), ATP-binding protein				
+101	4	Nitrate ABC transporter (EC 7.3.2.4), permease protein				

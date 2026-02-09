@@ -1,0 +1,81 @@
+PROTEIN_FUNCTION,LEVEL1_PREDICTION,LEVEL2_PREDICTION,ORIGINAL_CLUSTER_PREDICTION,CONFIDENCE,HAS_EC,EC_CLASS
+tRNA-5-carboxymethylaminomethyl-2-thiouridine(34) synthesis protein MnmG,Other,Other_General,8,0.1875,False,
+Stringent starvation protein A,Other,Other_General,8,0.1875,False,
+Ribonuclease D (EC 3.1.13.5),Enzymes,EC_3_Hydrolases,28,0.3333333333333333,True,3
+"""Type cbb3 cytochrome oxidase biogenesis protein CcoS, involved in heme b insertion""",Structural,Cytochrome_Complex,3,0.5333333333333333,False,
+CRISPR-associated protein Cse4,Other,Other_General,8,0.1875,False,
+General secretion pathway protein N,Metabolic,Metabolic_General,7,0.9166666666666666,False,
+Conjugative transfer protein TrbL,Other,Other_General,8,0.1875,False,
+Molybdopterin-synthase adenylyltransferase (EC 2.7.7.80),Enzymes,EC_2_Transferases,2,0.1276595744680851,True,2
+"""Oligopeptide ABC transporter (EC 7.4.2.6), substrate-binding protein OppA""",Enzymes,EC_7_Unknown,3,0.2222222222222222,True,7
+"""Thiol:disulfide interchange protein DsbE, cytochrome c biogenesis protein CcmG""",Structural,Cytochrome_Complex,3,0.5333333333333333,False,
+alpha-ribazole-5'-phosphate phosphatase (EC 3.1.3.73),Enzymes,EC_3_Hydrolases,28,0.3333333333333333,True,3
+"""NADH:ubiquinone reductase (Na(+)-transporting), subunit F (EC 7.2.1.1)""",Enzymes,EC_7_Unknown,3,0.2222222222222222,True,7
+V-type H+-transporting ATPase subunit K (EC 7.1.2.2),Enzymes,EC_7_Unknown,3,0.2222222222222222,True,7
+Ubiquinone biosynthesis regulatory protein kinase UbiB,Regulatory,Other_Regulatory,2,0.125,False,
+o-succinylbenzoate--CoA ligase (EC 6.2.1.26),Enzymes,EC_6_Ligases,12,0.4,True,6
+Trigger factor (EC 5.2.1.8),Enzymes,EC_5_Isomerases,16,0.3333333333333333,True,5
+tRNA-2-methylthio-N(6)-dimethylallyladenosine synthase (EC 2.8.4.3),Enzymes,EC_2_Transferases,2,0.1276595744680851,True,2
+"""Osmosensitive K+ channel KdpD, turgor pressure sensor / Osmosensitive K+ channel KdpD, histidine kinase""",Transporters,Other_Transporters,19,1.0,False,
+Na(+) H(+) antiporter subunit G,Transporters,Ion_Transporters,20,1.0,False,
+alpha-D-ribose 1-methylphosphonate 5-triphosphate synthase subunit PhnL (EC 2.7.8.37),Enzymes,EC_2_Transferases,2,0.1276595744680851,True,2
+Stage III sporulation protein AH (SpoIIIAH),Cell_Cycle,Cell_Cycle_General,22,0.7777777777777778,False,
+Methylglutaconyl-CoA hydratase (EC 4.2.1.18),Enzymes,EC_4_Lyases,4,0.22727272727272727,True,4
+trans-2-decenoyl-[acyl-carrier-protein] isomerase (EC 5.3.3.14),Enzymes,EC_5_Isomerases,16,0.3333333333333333,True,5
+sigma factor RpoE regulatory protein RseC,Regulatory,Other_Regulatory,2,0.125,False,
+"""Phage terminase, small subunit""",Structural,Cytochrome_Complex,3,0.5333333333333333,False,
+Phosphate transport system regulatory protein PhoU,Regulatory,Other_Regulatory,2,0.125,False,
+Urease metallocenter assembly GTPase UreG,Structural,Cytochrome_Complex,3,0.5333333333333333,False,
+"""Transcriptional repressor of the fructose operon, DeoR family""",Regulatory,Other_Regulatory,2,0.125,False,
+Transcriptional regulator CtsR,Regulatory,Other_Regulatory,2,0.125,False,
+Cobalt-precorrin-6B C(15)-methyltransferase [decarboxylating] (EC 2.1.1.196),Enzymes,EC_2_Transferases,2,0.1276595744680851,True,2
+Polyferredoxin NapH (periplasmic nitrate reductase),Other,Other_General,8,0.1875,False,
+"""Ribose operon repressor RbsR, LacI family""",Regulatory,Other_Regulatory,2,0.125,False,
+"""Xanthine dehydrogenase, molybdopterin-binding subunit (EC 1.17.1.4)""",Enzymes,EC_1_Oxidoreductases,2,0.2,True,1
+"""Type II/IV secretion system protein TadC, associated with Flp pilus assembly""",Structural,Cytochrome_Complex,3,0.5333333333333333,False,
+L(+)-tartrate dehydratase beta subunit (EC 4.2.1.32),Enzymes,EC_4_Lyases,4,0.22727272727272727,True,4
+Glycerol transport-related protein GlpU,Other,Other_General,8,0.1875,False,
+Nitrogenase FeMo-cofactor scaffold and assembly protein NifN,Structural,Protein_Complexes,35,0.8,False,
+"""Suppressor of sigma54-dependent transcription, PspA-like""",Regulatory,Other_Regulatory,2,0.125,False,
+Type IV pilus biogenesis protein PilE,Structural,Cytochrome_Complex,3,0.5333333333333333,False,
+[NiFe] hydrogenase nickel incorporation-associated protein HypB,Other,Other_General,8,0.1875,False,
+"""1,2-phenylacetyl-CoA epoxidase, subunit E (EC 1.14.13.149)""",Enzymes,EC_1_Oxidoreductases,2,0.2,True,1
+Phosphogluconate dehydratase (EC 4.2.1.12),Enzymes,EC_4_Lyases,4,0.22727272727272727,True,4
+Cyclohexadienyl dehydrogenase (EC 1.3.1.12)(EC 1.3.1.43),Enzymes,EC_1_Oxidoreductases,2,0.2,True,1
+"""2-oxoglutarate:ferredoxin oxidoreductase, gamma subunit (EC 1.2.7.3) / 2-oxoglutarate:ferredoxin oxidoreductase, alpha subunit (EC 1.2.7.3)""",Enzymes,EC_4_Lyases,4,0.22727272727272727,True,1
+Long-chain acyl-CoA dehydrogenase [fadNAE operon] (EC 1.3.8.8),Enzymes,EC_1_Oxidoreductases,2,0.2,True,1
+"""Putrescine efflux ABC transporter, permease protein SapC""",Transporters,ABC_Transporters,37,0.35714285714285715,False,
+Ketol-acid reductoisomerase (NADP(+)) (EC 1.1.1.86),Enzymes,EC_1_Oxidoreductases,2,0.2,True,1
+Sulfate adenylyltransferase subunit 2 (EC 2.7.7.4),Enzymes,EC_2_Transferases,2,0.1276595744680851,True,2
+Glycerol-3-phosphate regulon repressor GlpR,Regulatory,Other_Regulatory,2,0.125,False,
+Aerotolerance protein BatD,Other,Other_General,8,0.1875,False,
+UDP-glucose 4-epimerase (EC 5.1.3.2),Enzymes,EC_5_Isomerases,16,0.3333333333333333,True,5
+Glycine dehydrogenase (aminomethyl-transferring) (glycine cleavage system P2 protein) (EC 1.4.4.2),Enzymes,EC_1_Oxidoreductases,2,0.2,True,1
+Secreted hydrolase AttH family,Other,Other_General,8,0.1875,False,
+CRISPR-associated protein Csm5,Other,Other_General,8,0.1875,False,
+Pyrroloquinoline-quinone synthase (EC 1.3.3.11),Enzymes,EC_2_Transferases,2,0.1276595744680851,True,1
+"""RND efflux system, membrane fusion protein""",Transporters,ABC_Transporters,37,0.35714285714285715,False,
+Selenocysteine-containing,Other,Other_General,8,0.1875,False,
+Urocanate hydratase (EC 4.2.1.49),Enzymes,EC_4_Lyases,4,0.22727272727272727,True,4
+Propionate/sodium symporter,Transporters,ABC_Transporters,37,0.35714285714285715,False,
+Rhamnulose-1-phosphate aldolase (EC 4.1.2.19) / Lactaldehyde dehydrogenase (EC 1.2.1.22),Enzymes,EC_4_Lyases,4,0.22727272727272727,True,4
+"""Nickel ECF transporter, transmembrane component of energizing module NikQ""",Transporters,ABC_Transporters,37,0.35714285714285715,False,
+Respiratory nitrate reductase molybdenum cofactor assembly chaperone NarJ,Structural,Protein_Complexes,35,0.8,False,
+"""PTS system, mannose-specific IID component""",Other,Other_General,8,0.1875,False,
+"""PTS system, sorbitol-specific IIC component 2""",Other,Other_General,8,0.1875,False,
+beta-fructofuranosidase for sucrose-6-phoshate (EC 3.2.1.26),Enzymes,EC_4_Lyases,4,0.22727272727272727,True,3
+"""Sulfate/thiosulfate ABC transporter, sulfate-binding protein Spb""",Transporters,ABC_Transporters,37,0.35714285714285715,False,
+Tripartite tricarboxylate transporter TctC family,Transporters,ABC_Transporters,37,0.35714285714285715,False,
+"""Urea ABC transporter, substrate-binding protein UrtA""",Transporters,ABC_Transporters,37,0.35714285714285715,False,
+"""UDP-2,3-diacylglucosamine diphosphatase-like protein""",Other,Other_General,8,0.1875,False,
+4-deoxy-L-threo-5-hexosulose-uronate ketol-isomerase (EC 5.3.1.17),Enzymes,EC_5_Isomerases,16,0.3333333333333333,True,5
+"""Acetaldehyde dehydrogenase (acetylating) (EC 1.2.1.10), degradation of phenols, cresols, catechol""",Enzymes,EC_1_Oxidoreductases,2,0.2,True,1
+"""PTS system, cellobiose-specific IIC component""",Other,Other_General,8,0.1875,False,
+"""Phosphogluconate dehydrogenase (NADP(+)-dependent, decarboxylating) (EC 1.1.1.44)""",Enzymes,EC_1_Oxidoreductases,2,0.2,True,1
+"""ABC-type efflux pump, duplicated ATPase component YbhF""",Transporters,ABC_Transporters,37,0.35714285714285715,False,
+Cell division protein FtsN,Cell_Cycle,Cell_Cycle_General,22,0.7777777777777778,False,
+"""Cobyrinate a,c-diamide synthase (glutamine-hydrolyzing) (EC 6.3.5.11)""",Enzymes,EC_6_Ligases,12,0.4,True,6
+LSU ribosomal protein L27p,Structural,Cytochrome_Complex,3,0.5333333333333333,False,
+Cytochrome c biogenesis protein thiol-disulfide oxidoreductase CcdA (= DsbD),Structural,Cytochrome_Complex,3,0.5333333333333333,False,
+Succinylornithine transaminase (EC 2.6.1.81),Enzymes,EC_2_Transferases,2,0.1276595744680851,True,2
+"""Microcin maturation peptidase / Bacteriocin/lantibiotic efflux ABC transporter, permease/ATP-binding protein""",Transporters,ABC_Transporters,37,0.35714285714285715,False,

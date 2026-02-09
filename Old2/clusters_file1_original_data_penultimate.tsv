@@ -1,0 +1,101 @@
+PROTEIN_FUNCTION
+tRNA-5-carboxymethylaminomethyl-2-thiouridine(34) synthesis protein MnmE
+Heme O synthase (EC 2.5.1.141)
+Long-chain-fatty-acid--CoA ligase (EC 6.2.1.3)
+Type cbb3 cytochrome oxidase biogenesis protein CcoI @ Cu(2+)-exporting P-type ATPase (EC 7.2.2.9)
+CRISPR-associated protein Cse3
+General secretion pathway protein M
+Conjugative transfer protein TrbK
+Molybdopterin-guanine dinucleotide biosynthesis protein MobB
+"Oligopeptide ABC transporter (EC 7.4.2.6), permease protein OppC"
+Heme exporter protein CcmD
+Nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase (EC 2.4.2.21)
+"NADH:ubiquinone reductase (Na(+)-transporting), subunit E (EC 7.2.1.1)"
+V-type H+-transporting ATPase subunit I (EC 7.1.2.2)
+Ubiquinone biosynthesis accessory factor UbiJ
+o-succinylbenzoate synthase (EC 4.2.1.113)
+Peptidylprolyl cis-trans isomerase PpiD (EC 5.2.1.8)
+Sporulation protein YqfD
+"Osmosensitive K+ channel KdpD, turgor pressure sensor"
+Na(+) H(+) antiporter subunit F
+alpha-D-ribose 1-methylphosphonate 5-triphosphate synthase subunit PhnI (EC 2.7.8.37)
+Stage III sporulation protein AG (SpoIIIAG)
+"Methylcrotonoyl-CoA carboxylase, carboxyltransferase subunit (EC 6.4.1.4)"
+tRNA 5-(aminomethyl)-2-thiouridylate-methyltransferase (EC 2.1.1.61) / FAD-dependent cmnm(5)s(2)U34 oxidoreductase
+sigma factor RpoE negative regulatory protein RseB
+"Phage terminase, large subunit"
+Phosphate regulon transcriptional response regulator PhoP (=PhoB)
+Urease gamma subunit (EC 3.5.1.5)
+"PTS system, fructose-specific IIC component"
+Protein-arginine kinase activator protein McsA
+Cobalt-precorrin-6A reductase (EC 1.3.1.106)
+Periplasmic nitrate reductase component NapD
+"Ribose ABC transporter, substrate-binding protein RbsB"
+"Xanthine dehydrogenase, iron-sulfur subunit (EC 1.17.1.4) / Xanthine dehydrogenase, FAD-binding subunit (EC 1.17.1.4)"
+"Type II/IV secretion system ATP hydrolase TadA/VirB11/CpaF, TadA subfamily"
+L(+)-tartrate dehydratase alpha subunit (EC 4.2.1.32)
+"Glycerol ABC transporter, substrate-binding protein GlpV"
+Nitrogenase FeMo-cofactor scaffold and assembly protein NifE
+Psp operon transcriptional activator
+Type IV fimbrial biogenesis protein PilY1
+[NiFe] hydrogenase nickel incorporation protein HypA
+"1,2-phenylacetyl-CoA epoxidase, subunit D (EC 1.14.13.149)"
+4-hydroxy-2-oxoglutarate aldolase (EC 4.1.3.16) @ 2-dehydro-3-deoxyphosphogluconate aldolase (EC 4.1.2.14)
+Chorismate mutase I (EC 5.4.99.5) / Cyclohexadienyl dehydrogenase (EC 1.3.1.12)(EC 1.3.1.43)
+"2-oxoglutarate:ferredoxin oxidoreductase, gamma subunit (EC 1.2.7.3)"
+Enoyl-CoA hydratase [fadNAE operon] (EC 4.2.1.17)
+"Putrescine efflux ABC transporter, permease protein SapB"
+Dihydroxy-acid dehydratase (EC 4.2.1.9)
+Sulfate adenylyltransferase subunit 1 (EC 2.7.7.4) / Adenylylsulfate kinase (EC 2.7.1.25)
+Glycerol-3-phosphate dehydrogenase (EC 1.1.5.3)
+Aerotolerance protein BatC
+Galactose-1-phosphate uridylyltransferase (EC 2.7.7.10)
+Glycine dehydrogenase (aminomethyl-transferring) (glycine cleavage system P1 protein) (EC 1.4.4.2)
+AttG component of AttEFGH ABC transport system
+CRISPR-associated protein Csm4
+PQQ precursor peptide PqqA
+"RND efflux system, inner membrane transporter"
+Formate dehydrogenase O gamma subunit (EC 1.17.1.9)
+Imidazolonepropionase (EC 3.5.2.7)
+Proline/sodium symporter PutP @ Propionate/sodium symporter
+Rhamnulose-1-phosphate aldolase (EC 4.1.2.19)
+"Nickel ECF transporter, substrate-binding protein NikM / Nickel ECF transporter, additional substrate-specific protein NikN"
+Respiratory nitrate reductase (quinone) gamma subunit (EC 1.7.5.1)
+"PTS system, mannose-specific IIC component"
+"PTS system, sorbitol-specific IIC component"
+beta-fructofuranosidase (EC 3.2.1.26) @ beta-fructofuranosidase for sucrose-6-phoshate (EC 3.2.1.26)
+"Sulfate/thiosulfate ABC transporter (EC 7.3.2.3), substrate-binding protein CysP"
+Tripartite tricarboxylate transporter TctB family
+"Urea ABC transporter, permease protein UrtC"
+"1,2-diacylglycerol 3-alpha-glucuronosyltransferase"
+2-deoxy-D-gluconate 3-dehydrogenase (EC 1.1.1.125)
+"Acetaldehyde dehydrogenase (acetylating) (EC 1.2.1.10) @ Acetaldehyde dehydrogenase (acetylating) (EC 1.2.1.10), degradation of phenols, cresols, catechol"
+"PTS system, cellobiose-specific IIB component (EC 2.7.1.205)"
+"OpcA, an allosteric effector of glucose-6-phosphate dehydrogenase, actinobacterial"
+ABC-type efflux pump permease component YbhS
+Arginyl-tRNA synthetase (EC 6.1.1.19)
+"ATP:Cob(I)alamin adenosyltransferase (EC 2.5.1.17), cobalamin synthesis"
+LSU ribosomal protein L21p
+Cytochrome c biogenesis protein CcsB (= ResB)
+Succinylglutamic semialdehyde dehydrogenase (EC 1.2.1.71)
+Microcin maturation peptidase
+"Cobalt ECF transporter, substrate-binding protein CbiM"
+Methylphosphotriester-DNA--protein-cysteine S-methyltransferase (EC 2.1.1.n11)
+Ferrous iron transporter-associated protein FeoA
+Flagellar cap protein FliD
+"Flp pilus assembly protein, pilin Flp"
+Fumarate reductase subunit D
+Glycogen phosphorylase (EC 2.4.1.1)
+dTDP-4-dehydrorhamnose reductase (EC 1.1.1.133)
+"Ribonucleotide reductase, class Ib (aerobic), beta subunit (EC 1.17.4.1)"
+"Glycerol-3-phosphate ABC transporter (EC 7.6.2.10), permease protein UgpE"
+"Hemin ABC transporter, substrate-binding protein HmuT/HemT/ChuT/HutB"
+IncF plasmid conjugative transfer pilus assembly protein TraK
+L-ribulose-5-phosphate 4-epimerase (EC 5.1.3.4)
+"L-serine dehydratase, beta subunit (EC 4.3.1.17) / L-serine dehydratase, alpha subunit (EC 4.3.1.17)"
+Segregation and condensation protein B
+Lipoprotein releasing system transmembrane protein LolE
+MCE-family protein MceD
+Mannose-6-phosphate isomerase (EC 5.3.1.8)
+Ton complex ExbD subunit
+"Nitrate ABC transporter (EC 7.3.2.4), substrate-binding protein"

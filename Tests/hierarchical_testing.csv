@@ -1,0 +1,21 @@
+PROTEIN_FUNCTION,LEVEL1_PREDICTION,LEVEL2_PREDICTION,ORIGINAL_CLUSTER_PREDICTION,CONFIDENCE,HAS_EC,EC_CLASS
+"""Cobalt ECF transporter, transmembrane component of energizing module CbiQ""",Transporters,ABC_Transporters,37,0.35714285714285715,False,
+Methylphosphotriester-DNA--protein-cysteine S-methyltransferase (EC 2.1.1.n11) / DNA-3-methyladenine glycosylase II (EC 3.2.2.21),Enzymes,EC_4_Lyases,4,0.22727272727272727,True,3
+Ferrous iron-sensing transcriptional regulator FeoC,Regulatory,Other_Regulatory,2,0.125,False,
+Flagellar protein FlaG,Other,Other_General,8,0.1875,False,
+"""Flp pilus assembly protein, secretin RcpA""",Structural,Cytochrome_Complex,3,0.5333333333333333,False,
+"""Succinate dehydrogenase (quinonol) Fumarate reductase (quinol), iron-sulfur subunit (EC 1.3.5.1)""",Enzymes,EC_4_Lyases,4,0.22727272727272727,True,1
+"""Glycogen synthase, ADP-glucose transglucosylase (EC 2.4.1.21)""",Enzymes,EC_2_Transferases,2,0.1276595744680851,True,2
+"""dTDP-glucose 4,6-dehydratase (EC 4.2.1.46)""",Enzymes,EC_4_Lyases,4,0.22727272727272727,True,4
+Ribonucleotide reduction protein NrdI,Other,Other_General,8,0.1875,False,
+"""Glycerol-3-phosphate ABC transporter (EC 7.6.2.10), substrate-binding protein UgpB""",Enzymes,EC_7_Unknown,3,0.2222222222222222,True,7
+Hemin uptake ring-cleaving oxygenase HmuS/ChuS,Transporters,ABC_Transporters,37,0.35714285714285715,False,
+IncF plasmid conjugative transfer pilus assembly protein TraL,Structural,Cytochrome_Complex,3,0.5333333333333333,False,
+Ribulokinase (EC 2.7.1.16),Enzymes,EC_2_Transferases,2,0.1276595744680851,True,2
+Serine transporter,Transporters,ABC_Transporters,37,0.35714285714285715,False,
+Tryptophanyl-tRNA synthetase (EC 6.1.1.2),Enzymes,EC_4_Lyases,4,0.22727272727272727,True,6
+Lipoprotein-releasing system ATP-binding protein LolD,Other,Other_General,8,0.1875,False,
+MCE-family protein MceF,Other,Other_General,8,0.1875,False,
+Phosphomannomutase (EC 5.4.2.8),Enzymes,EC_5_Isomerases,16,0.3333333333333333,True,5
+Ton complex TonB subunit,Structural,Cytochrome_Complex,3,0.5333333333333333,False,
+Response regulator NasT,Regulatory,Other_Regulatory,2,0.125,False,

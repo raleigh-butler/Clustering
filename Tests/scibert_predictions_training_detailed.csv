@@ -1,0 +1,81 @@
+PROTEIN_FUNCTION,Unnamed: 1,Unnamed: 2,Unnamed: 3,Unnamed: 4,PREDICTED_CLUSTER,SIMILARITY_SCORE
+tRNA-5-carboxymethylaminomethyl-2-thiouridine(34) synthesis protein MnmG,,,,,2,0.91033447
+Stringent starvation protein A,,,,,7,0.93535143
+Ribonuclease D (EC 3.1.13.5),,,,,2,0.9286994
+"""Type cbb3 cytochrome oxidase biogenesis protein CcoS, involved in heme b insertion""",,,,,3,0.8874922
+CRISPR-associated protein Cse4,,,,,6,0.9840536
+General secretion pathway protein N,,,,,7,0.9774303
+Conjugative transfer protein TrbL,,,,,8,0.9765144
+Molybdopterin-synthase adenylyltransferase (EC 2.7.7.80),,,,,12,0.9866104
+"""Oligopeptide ABC transporter (EC 7.4.2.6), substrate-binding protein OppA""",,,,,10,0.89977837
+"""Thiol:disulfide interchange protein DsbE, cytochrome c biogenesis protein CcmG""",,,,,3,0.8696522
+alpha-ribazole-5'-phosphate phosphatase (EC 3.1.3.73),,,,,12,0.96140075
+"""NADH:ubiquinone reductase (Na(+)-transporting), subunit F (EC 7.2.1.1)""",,,,,13,0.9412066
+V-type H+-transporting ATPase subunit K (EC 7.1.2.2),,,,,14,0.9957001
+Ubiquinone biosynthesis regulatory protein kinase UbiB,,,,,11,0.9378712
+o-succinylbenzoate--CoA ligase (EC 6.2.1.26),,,,,23,0.9643228
+Trigger factor (EC 5.2.1.8),,,,,2,0.8868664
+tRNA-2-methylthio-N(6)-dimethylallyladenosine synthase (EC 2.8.4.3),,,,,12,0.9654801
+"""Osmosensitive K+ channel KdpD, turgor pressure sensor / Osmosensitive K+ channel KdpD, histidine kinase""",,,,,19,0.63510555
+Na(+) H(+) antiporter subunit G,,,,,20,0.9927068
+alpha-D-ribose 1-methylphosphonate 5-triphosphate synthase subunit PhnL (EC 2.7.8.37),,,,,21,0.982994
+Stage III sporulation protein AH (SpoIIIAH),,,,,22,0.9931706
+Methylglutaconyl-CoA hydratase (EC 4.2.1.18),,,,,23,0.98236525
+trans-2-decenoyl-[acyl-carrier-protein] isomerase (EC 5.3.3.14),,,,,23,0.9746798
+sigma factor RpoE regulatory protein RseC,,,,,35,0.9444469
+"""Phage terminase, small subunit""",,,,,26,0.9138682
+Phosphate transport system regulatory protein PhoU,,,,,27,0.9356327
+Urease metallocenter assembly GTPase UreG,,,,,35,0.9354334
+"""Transcriptional repressor of the fructose operon, DeoR family""",,,,,26,0.87950826
+Transcriptional regulator CtsR,,,,,18,0.9079058
+Cobalt-precorrin-6B C(15)-methyltransferase [decarboxylating] (EC 2.1.1.196),,,,,31,0.9801842
+Polyferredoxin NapH (periplasmic nitrate reductase),,,,,32,0.94207674
+"""Ribose operon repressor RbsR, LacI family""",,,,,26,0.8985198
+"""Xanthine dehydrogenase, molybdopterin-binding subunit (EC 1.17.1.4)""",,,,,34,0.91309345
+"""Type II/IV secretion system protein TadC, associated with Flp pilus assembly""",,,,,3,0.86210084
+L(+)-tartrate dehydratase beta subunit (EC 4.2.1.32),,,,,36,0.9664707
+Glycerol transport-related protein GlpU,,,,,18,0.8987336
+Nitrogenase FeMo-cofactor scaffold and assembly protein NifN,,,,,35,0.9442958
+"""Suppressor of sigma54-dependent transcription, PspA-like""",,,,,26,0.88364255
+Type IV pilus biogenesis protein PilE,,,,,7,0.9045079
+[NiFe] hydrogenase nickel incorporation-associated protein HypB,,,,,18,0.9422268
+"""1,2-phenylacetyl-CoA epoxidase, subunit E (EC 1.14.13.149)""",,,,,13,0.92110324
+Phosphogluconate dehydratase (EC 4.2.1.12),,,,,23,0.9626443
+Cyclohexadienyl dehydrogenase (EC 1.3.1.12)(EC 1.3.1.43),,,,,23,0.95587957
+"""2-oxoglutarate:ferredoxin oxidoreductase, gamma subunit (EC 1.2.7.3) / 2-oxoglutarate:ferredoxin oxidoreductase, alpha subunit (EC 1.2.7.3)""",,,,,34,0.89899457
+Long-chain acyl-CoA dehydrogenase [fadNAE operon] (EC 1.3.8.8),,,,,4,0.9549679
+"""Putrescine efflux ABC transporter, permease protein SapC""",,,,,3,0.87333924
+Ketol-acid reductoisomerase (NADP(+)) (EC 1.1.1.86),,,,,23,0.94943666
+Sulfate adenylyltransferase subunit 2 (EC 2.7.7.4),,,,,12,0.96581244
+Glycerol-3-phosphate regulon repressor GlpR,,,,,18,0.9386208
+Aerotolerance protein BatD,,,,,18,0.91683674
+UDP-glucose 4-epimerase (EC 5.1.3.2),,,,,4,0.9715744
+Glycine dehydrogenase (aminomethyl-transferring) (glycine cleavage system P2 protein) (EC 1.4.4.2),,,,,23,0.95554334
+Secreted hydrolase AttH family,,,,,35,0.9096801
+CRISPR-associated protein Csm5,,,,,6,0.9830529
+Pyrroloquinoline-quinone synthase (EC 1.3.3.11),,,,,16,0.97706723
+"""RND efflux system, membrane fusion protein""",,,,,26,0.85945475
+Selenocysteine-containing,,,,,32,0.7941659
+Urocanate hydratase (EC 4.2.1.49),,,,,23,0.9656115
+Propionate/sodium symporter,,,,,18,0.88672626
+Rhamnulose-1-phosphate aldolase (EC 4.1.2.19) / Lactaldehyde dehydrogenase (EC 1.2.1.22),,,,,4,0.965564
+"""Nickel ECF transporter, transmembrane component of energizing module NikQ""",,,,,3,0.8845672
+Respiratory nitrate reductase molybdenum cofactor assembly chaperone NarJ,,,,,35,0.94238466
+"""PTS system, mannose-specific IID component""",,,,,29,0.87834024
+"""PTS system, sorbitol-specific IIC component 2""",,,,,3,0.8531853
+beta-fructofuranosidase for sucrose-6-phoshate (EC 3.2.1.26),,,,,31,0.9214018
+"""Sulfate/thiosulfate ABC transporter, sulfate-binding protein Spb""",,,,,3,0.88006485
+Tripartite tricarboxylate transporter TctC family,,,,,11,0.90218234
+"""Urea ABC transporter, substrate-binding protein UrtA""",,,,,3,0.8736464
+"""UDP-2,3-diacylglucosamine diphosphatase-like protein""",,,,,9,0.8790474
+4-deoxy-L-threo-5-hexosulose-uronate ketol-isomerase (EC 5.3.1.17),,,,,23,0.97320294
+"""Acetaldehyde dehydrogenase (acetylating) (EC 1.2.1.10), degradation of phenols, cresols, catechol""",,,,,34,0.87151253
+"""PTS system, cellobiose-specific IIC component""",,,,,29,0.87025297
+"""Phosphogluconate dehydrogenase (NADP(+)-dependent, decarboxylating) (EC 1.1.1.44)""",,,,,34,0.92195815
+"""ABC-type efflux pump, duplicated ATPase component YbhF""",,,,,3,0.8559662
+Cell division protein FtsN,,,,,35,0.9467881
+"""Cobyrinate a,c-diamide synthase (glutamine-hydrolyzing) (EC 6.3.5.11)""",,,,,31,0.9143664
+LSU ribosomal protein L27p,,,,,18,0.8727088
+Cytochrome c biogenesis protein thiol-disulfide oxidoreductase CcdA (= DsbD),,,,,32,0.956435
+Succinylornithine transaminase (EC 2.6.1.81),,,,,23,0.9564007
+"""Microcin maturation peptidase / Bacteriocin/lantibiotic efflux ABC transporter, permease/ATP-binding protein""",,,,,3,0.86745054

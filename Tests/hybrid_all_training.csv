@@ -1,0 +1,81 @@
+PROTEIN_FUNCTION,CLEAN_TEXT,EC_NUMBER,IS_ENZYME,PREDICTED_CLUSTER,SIMILARITY_SCORE
+tRNA-5-carboxymethylaminomethyl-2-thiouridine(34) synthesis protein MnmG,tRNA-5-carboxymethylaminomethyl-2-thiouridine 34 synthesis protein MnmG,,False,18,0.9113759138982008
+Stringent starvation protein A,Stringent starvation protein A,,False,7,0.9420916480509491
+Ribonuclease D (EC 3.1.13.5),Ribonuclease D,3.1.13.5,True,17,0.905971345885866
+"""Type cbb3 cytochrome oxidase biogenesis protein CcoS, involved in heme b insertion""","Type cbb3 cytochrome oxidase biogenesis protein CcoS, involved in heme b insertion",,False,11,0.9373278589774436
+CRISPR-associated protein Cse4,CRISPR-associated protein Cse4,,False,6,0.9853862870939292
+General secretion pathway protein N,General secretion pathway protein N,,False,7,0.9831126811390906
+Conjugative transfer protein TrbL,Conjugative transfer protein TrbL,,False,8,0.981939449068819
+Molybdopterin-synthase adenylyltransferase (EC 2.7.7.80),Molybdopterin-synthase adenylyltransferase,2.7.7.80,True,9,0.9654754259020479
+"""Oligopeptide ABC transporter (EC 7.4.2.6), substrate-binding protein OppA""","Oligopeptide ABC transporter , substrate-binding protein OppA",7.4.2.6,True,10,0.9837395642229536
+"""Thiol:disulfide interchange protein DsbE, cytochrome c biogenesis protein CcmG""","Thiol:disulfide interchange protein DsbE, cytochrome c biogenesis protein CcmG",,False,11,0.9543720383384635
+alpha-ribazole-5'-phosphate phosphatase (EC 3.1.3.73),alpha-ribazole-5 -phosphate phosphatase,3.1.3.73,True,23,0.9244243463436861
+"""NADH:ubiquinone reductase (Na(+)-transporting), subunit F (EC 7.2.1.1)""","NADH:ubiquinone reductase Na + -transporting , subunit F",7.2.1.1,True,13,0.9738527511540355
+V-type H+-transporting ATPase subunit K (EC 7.1.2.2),V-type H+-transporting ATPase subunit K,7.1.2.2,True,14,0.9915252042792737
+Ubiquinone biosynthesis regulatory protein kinase UbiB,Ubiquinone biosynthesis regulatory protein kinase UbiB,,False,11,0.9447074583661029
+o-succinylbenzoate--CoA ligase (EC 6.2.1.26),o-succinylbenzoate--CoA ligase,6.2.1.26,True,4,0.9035283656252303
+Trigger factor (EC 5.2.1.8),Trigger factor,5.2.1.8,True,25,0.8315493591315654
+tRNA-2-methylthio-N(6)-dimethylallyladenosine synthase (EC 2.8.4.3),tRNA-2-methylthio-N 6 -dimethylallyladenosine synthase,2.8.4.3,True,12,0.9399357548894749
+"""Osmosensitive K+ channel KdpD, turgor pressure sensor / Osmosensitive K+ channel KdpD, histidine kinase""","Osmosensitive K+ channel KdpD, turgor pressure sensor | Osmosensitive K+ channel KdpD, histidine kinase",,False,19,0.894877496568866
+Na(+) H(+) antiporter subunit G,Na + H + antiporter subunit G,,False,20,0.9915939693793377
+alpha-D-ribose 1-methylphosphonate 5-triphosphate synthase subunit PhnL (EC 2.7.8.37),alpha-D-ribose 1-methylphosphonate 5-triphosphate synthase subunit PhnL,2.7.8.37,True,21,0.9771742175996905
+Stage III sporulation protein AH (SpoIIIAH),Stage III sporulation protein AH SpoIIIAH,,False,22,0.980264005413096
+Methylglutaconyl-CoA hydratase (EC 4.2.1.18),Methylglutaconyl-CoA hydratase,4.2.1.18,True,23,0.9612127920234379
+trans-2-decenoyl-[acyl-carrier-protein] isomerase (EC 5.3.3.14),trans-2-decenoyl- acyl-carrier-protein isomerase,5.3.3.14,True,4,0.9611167258088684
+sigma factor RpoE regulatory protein RseC,sigma factor RpoE regulatory protein RseC,,False,35,0.9403948102280139
+"""Phage terminase, small subunit""","Phage terminase, small subunit",,False,26,0.9605974156603383
+Phosphate transport system regulatory protein PhoU,Phosphate transport system regulatory protein PhoU,,False,18,0.9422928253174914
+Urease metallocenter assembly GTPase UreG,Urease metallocenter assembly GTPase UreG,,False,35,0.9374149096655553
+"""Transcriptional repressor of the fructose operon, DeoR family""","Transcriptional repressor of the fructose operon, DeoR family",,False,26,0.8924733611173085
+Transcriptional regulator CtsR,Transcriptional regulator CtsR,,False,18,0.9218579883112786
+Cobalt-precorrin-6B C(15)-methyltransferase [decarboxylating] (EC 2.1.1.196),Cobalt-precorrin-6B C 15 -methyltransferase decarboxylating,2.1.1.196,True,31,0.9388296405845451
+Polyferredoxin NapH (periplasmic nitrate reductase),Polyferredoxin NapH periplasmic nitrate reductase,,False,32,0.9154235841802731
+"""Ribose operon repressor RbsR, LacI family""","Ribose operon repressor RbsR, LacI family",,False,27,0.9275637516963507
+"""Xanthine dehydrogenase, molybdopterin-binding subunit (EC 1.17.1.4)""","Xanthine dehydrogenase, molybdopterin-binding subunit",1.17.1.4,True,34,0.9716221046838993
+"""Type II/IV secretion system protein TadC, associated with Flp pilus assembly""","Type II | IV secretion system protein TadC, associated with Flp pilus assembly",,False,35,0.9112079044740338
+L(+)-tartrate dehydratase beta subunit (EC 4.2.1.32),L + -tartrate dehydratase beta subunit,4.2.1.32,True,36,0.9551842887761766
+Glycerol transport-related protein GlpU,Glycerol transport-related protein GlpU,,False,18,0.9186402805672544
+Nitrogenase FeMo-cofactor scaffold and assembly protein NifN,Nitrogenase FeMo-cofactor scaffold and assembly protein NifN,,False,35,0.9376929459045651
+"""Suppressor of sigma54-dependent transcription, PspA-like""","Suppressor of sigma54-dependent transcription, PspA-like",,False,26,0.9124958669964481
+Type IV pilus biogenesis protein PilE,Type IV pilus biogenesis protein PilE,,False,7,0.91846518423442
+[NiFe] hydrogenase nickel incorporation-associated protein HypB,NiFe hydrogenase nickel incorporation-associated protein HypB,,False,18,0.9546286043594356
+"""1,2-phenylacetyl-CoA epoxidase, subunit E (EC 1.14.13.149)""","1,2-phenylacetyl-CoA epoxidase, subunit E",1.14.13.149,True,34,0.9393303494954495
+Phosphogluconate dehydratase (EC 4.2.1.12),Phosphogluconate dehydratase,4.2.1.12,True,23,0.9249864657557165
+Cyclohexadienyl dehydrogenase (EC 1.3.1.12)(EC 1.3.1.43),Cyclohexadienyl dehydrogenase,1.3.1.12,True,9,0.9283619416427558
+"""2-oxoglutarate:ferredoxin oxidoreductase, gamma subunit (EC 1.2.7.3) / 2-oxoglutarate:ferredoxin oxidoreductase, alpha subunit (EC 1.2.7.3)""","2-oxoglutarate:ferredoxin oxidoreductase, gamma subunit | 2-oxoglutarate:ferredoxin oxidoreductase, alpha subunit",1.2.7.3,True,24,0.9201767990572318
+Long-chain acyl-CoA dehydrogenase [fadNAE operon] (EC 1.3.8.8),Long-chain acyl-CoA dehydrogenase fadNAE operon,1.3.8.8,True,2,0.9430069528107542
+"""Putrescine efflux ABC transporter, permease protein SapC""","Putrescine efflux ABC transporter, permease protein SapC",,False,37,0.9615003641760523
+Ketol-acid reductoisomerase (NADP(+)) (EC 1.1.1.86),Ketol-acid reductoisomerase NADP +,1.1.1.86,True,21,0.8939445825403758
+Sulfate adenylyltransferase subunit 2 (EC 2.7.7.4),Sulfate adenylyltransferase subunit 2,2.7.7.4,True,9,0.9386807254916593
+Glycerol-3-phosphate regulon repressor GlpR,Glycerol-3-phosphate regulon repressor GlpR,,False,18,0.947866281064501
+Aerotolerance protein BatD,Aerotolerance protein BatD,,False,18,0.9289080150964071
+UDP-glucose 4-epimerase (EC 5.1.3.2),UDP-glucose 4-epimerase,5.1.3.2,True,4,0.9400562502294992
+Glycine dehydrogenase (aminomethyl-transferring) (glycine cleavage system P2 protein) (EC 1.4.4.2),Glycine dehydrogenase aminomethyl-transferring glycine cleavage system P2 protein,1.4.4.2,True,9,0.9472348443867209
+Secreted hydrolase AttH family,Secreted hydrolase AttH family,,False,18,0.920230679054509
+CRISPR-associated protein Csm5,CRISPR-associated protein Csm5,,False,6,0.9839061879168536
+Pyrroloquinoline-quinone synthase (EC 1.3.3.11),Pyrroloquinoline-quinone synthase,1.3.3.11,True,16,0.9413864298129879
+"""RND efflux system, membrane fusion protein""","RND efflux system, membrane fusion protein",,False,37,0.9051739585359246
+Selenocysteine-containing,Selenocysteine-containing,,False,2,0.8292887745161532
+Urocanate hydratase (EC 4.2.1.49),Urocanate hydratase,4.2.1.49,True,16,0.9308236743451435
+Propionate/sodium symporter,Propionate | sodium symporter,,False,2,0.8083634624269496
+Rhamnulose-1-phosphate aldolase (EC 4.1.2.19) / Lactaldehyde dehydrogenase (EC 1.2.1.22),Rhamnulose-1-phosphate aldolase | Lactaldehyde dehydrogenase,4.1.2.19,True,4,0.9217585402134452
+"""Nickel ECF transporter, transmembrane component of energizing module NikQ""","Nickel ECF transporter, transmembrane component of energizing module NikQ",,False,11,0.9435718699804974
+Respiratory nitrate reductase molybdenum cofactor assembly chaperone NarJ,Respiratory nitrate reductase molybdenum cofactor assembly chaperone NarJ,,False,11,0.9465717714131517
+"""PTS system, mannose-specific IID component""","PTS system, mannose-specific IID component",,False,29,0.9341165760218598
+"""PTS system, sorbitol-specific IIC component 2""","PTS system, sorbitol-specific IIC component 2",,False,29,0.9240658314186072
+beta-fructofuranosidase for sucrose-6-phoshate (EC 3.2.1.26),beta-fructofuranosidase for sucrose-6-phoshate,3.2.1.26,True,16,0.8697128600438901
+"""Sulfate/thiosulfate ABC transporter, sulfate-binding protein Spb""","Sulfate | thiosulfate ABC transporter, sulfate-binding protein Spb",,False,27,0.952995006790857
+Tripartite tricarboxylate transporter TctC family,Tripartite tricarboxylate transporter TctC family,,False,11,0.9125043313008181
+"""Urea ABC transporter, substrate-binding protein UrtA""","Urea ABC transporter, substrate-binding protein UrtA",,False,37,0.9648159834469191
+"""UDP-2,3-diacylglucosamine diphosphatase-like protein""","UDP-2,3-diacylglucosamine diphosphatase-like protein",,False,15,0.930172052186519
+4-deoxy-L-threo-5-hexosulose-uronate ketol-isomerase (EC 5.3.1.17),4-deoxy-L-threo-5-hexosulose-uronate ketol-isomerase,5.3.1.17,True,4,0.9478559386038625
+"""Acetaldehyde dehydrogenase (acetylating) (EC 1.2.1.10), degradation of phenols, cresols, catechol""","Acetaldehyde dehydrogenase acetylating , degradation of phenols, cresols, catechol",1.2.1.10,True,24,0.8731495360451726
+"""PTS system, cellobiose-specific IIC component""","PTS system, cellobiose-specific IIC component",,False,29,0.9342316492140256
+"""Phosphogluconate dehydrogenase (NADP(+)-dependent, decarboxylating) (EC 1.1.1.44)""","Phosphogluconate dehydrogenase NADP + -dependent, decarboxylating",1.1.1.44,True,33,0.9134402326869353
+"""ABC-type efflux pump, duplicated ATPase component YbhF""","ABC-type efflux pump, duplicated ATPase component YbhF",,False,11,0.9494782489157112
+Cell division protein FtsN,Cell division protein FtsN,,False,35,0.9433772299742271
+"""Cobyrinate a,c-diamide synthase (glutamine-hydrolyzing) (EC 6.3.5.11)""","Cobyrinate a,c-diamide synthase glutamine-hydrolyzing",6.3.5.11,True,23,0.9070036831634557
+LSU ribosomal protein L27p,LSU ribosomal protein L27p,,False,18,0.8972271260657558
+Cytochrome c biogenesis protein thiol-disulfide oxidoreductase CcdA (= DsbD),Cytochrome c biogenesis protein thiol-disulfide oxidoreductase CcdA = DsbD,,False,11,0.9445676336752646
+Succinylornithine transaminase (EC 2.6.1.81),Succinylornithine transaminase,2.6.1.81,True,23,0.906882170522265
+"""Microcin maturation peptidase / Bacteriocin/lantibiotic efflux ABC transporter, permease/ATP-binding protein""","Microcin maturation peptidase | Bacteriocin | lantibiotic efflux ABC transporter, permease | ATP-binding protein",,False,27,0.8896783358496976

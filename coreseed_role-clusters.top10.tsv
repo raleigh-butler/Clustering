@@ -1,0 +1,162 @@
+>2	size=25
+	16S rRNA (guanine(527)-N(7))-methyltransferase (EC 2.1.1.170)
+	2-oxoglutarate reductase (EC 1.1.1.399)
+	2-polyprenyl-6-hydroxyphenyl methylase (EC 2.1.1.222)
+	3-demethylubiquinol 3-O-methyltransferase (EC 2.1.1.64)
+	3-demethylubiquinol 3-O-methyltransferase (EC 2.1.1.64) @ 2-polyprenyl-6-hydroxyphenyl methylase (EC 2.1.1.222)
+	Chromosomal replication initiator protein DnaA
+	Chromosome (plasmid) partitioning protein ParA
+	Chromosome (plasmid) partitioning protein ParB
+	Chromosome (plasmid) partitioning protein ParB-2
+	DNA gyrase subunit A (EC 5.6.2.2)
+	DNA gyrase subunit B (EC 5.6.2.2)
+	DNA polymerase III beta subunit, sliding clamp
+	DNA recombination and repair protein RecF
+	Inner membrane protein translocase and chaperone YidC, long form
+	Inner membrane protein translocase and chaperone YidC, short form OxaI-like
+	LSU ribosomal protein L34p
+	Membrane protein insertion efficiency factor YidD
+	N-acetylmuramic acid 6-phosphate phosphatase (EC 3.1.3.105)
+	Phosphoglycerate dehydrogenase (EC 1.1.1.95)
+	Phosphoglycerate dehydrogenase (EC 1.1.1.95) @ 2-oxoglutarate reductase (EC 1.1.1.399)
+	Phosphoserine aminotransferase (EC 2.6.1.52)
+	Ribonuclease P protein component (EC 3.1.26.5)
+	Serine--glyoxylate aminotransferase (EC 2.6.1.45)
+	tRNA-5-carboxymethylaminomethyl-2-thiouridine(34) synthesis protein MnmE
+	tRNA-5-carboxymethylaminomethyl-2-thiouridine(34) synthesis protein MnmG
+//
+>3	size=23
+	ClpXP protease specificity-enhancing factor SspB
+	Copper metallochaperone PcuC inserts Cu(I) into CoxB
+	Cytochrome bc complex, cytochrome b subunit PetD type
+	Cytochrome bc complex, cytochrome b subunit b6/QcrB type (EC 7.1.1.8)
+	Cytochrome bc complex, cytochrome b subunit b6/QcrB type (EC 7.1.1.8) / Cytochrome bc complex, cytochrome b subunit PetD type
+	Cytochrome bc complex, cytochrome c1 subunit
+	Cytochrome bc complex, diheme cytochrome c subunit QcrC type
+	Cytochrome bc complex, iron-sulfur subunit QcrA (EC 7.1.1.8)
+	Cytochrome bo(3) ubiquinol oxidase (H(+)-transporting), subunit 1 (EC 7.1.1.3)
+	Cytochrome bo(3) ubiquinol oxidase (H(+)-transporting), subunit 2 (EC 7.1.1.3)
+	Cytochrome bo(3) ubiquinol oxidase subunit 3
+	Cytochrome bo(3) ubiquinol oxidase subunit 4
+	Cytochrome c oxidase polypeptide I (EC 7.1.1.9)
+	Cytochrome c oxidase polypeptide II (EC 7.1.1.9)
+	Cytochrome c oxidase polypeptide III (EC 7.1.1.9)
+	Cytochrome c oxidase polypeptide III, CoxP (EC 7.1.1.9)
+	Cytochrome c oxidase polypeptide IV (EC 7.1.1.9)
+	Cytochrome oxidase biogenesis protein Cox11-CtaG, copper delivery to Cox1
+	Cytochrome oxidase biogenesis protein ScoI involved in Cu(I) insertion into CoxB
+	Cytochrome oxidase locus protein CoxF
+	Heme A synthase, cytochrome oxidase biogenesis protein Cox15-CtaA
+	Heme O synthase (EC 2.5.1.141)
+	Stringent starvation protein A
+//
+>4	size=15
+	3-hydroxyacyl-CoA dehydrogenase (EC 1.1.1.35)
+	3-hydroxybutyryl-CoA dehydrogenase (EC 1.1.1.157)
+	3-hydroxybutyryl-CoA epimerase (EC 5.1.2.3)
+	3-ketoacyl-CoA thiolase (EC 2.3.1.16)
+	3-ketoacyl-CoA thiolase (EC 2.3.1.16) @ Acetyl-CoA C-acyltransferase (EC 2.3.1.9)
+	Acetoacetyl-CoA reductase (EC 1.1.1.36)
+	Acetyl-CoA C-acyltransferase (EC 2.3.1.9)
+	Delta(3)-Delta(2)-enoyl-CoA isomerase (EC 5.3.3.8)
+	Enoyl-CoA hydratase (EC 4.2.1.17)
+	Enoyl-CoA hydratase (EC 4.2.1.17) @ 3-hydroxybutyryl-CoA epimerase (EC 5.1.2.3) / 3-hydroxyacyl-CoA dehydrogenase (EC 1.1.1.35)
+	Enoyl-CoA hydratase (EC 4.2.1.17) @ 3-hydroxybutyryl-CoA epimerase (EC 5.1.2.3) @ Delta(3)-Delta(2)-enoyl-CoA isomerase (EC 5.3.3.8) / 3-hydroxyacyl-CoA dehydrogenase (EC 1.1.1.35)
+	Enoyl-CoA hydratase [isoleucine degradation] (EC 4.2.1.17)
+	Enoyl-CoA hydratase [isoleucine degradation] (EC 4.2.1.17) @ 3-hydroxybutyryl-CoA epimerase (EC 5.1.2.3) / 3-hydroxyacyl-CoA dehydrogenase (EC 1.1.1.35)
+	Long-chain-fatty-acid--CoA ligase (EC 6.2.1.3)
+	Ribonuclease D (EC 3.1.13.5)
+//
+>5	size=15
+	Copper(I) chaperone CopZ
+	Cu(+)-exporting P-type ATPase (EC 7.2.2.8)
+	Cu(2+)-exporting P-type ATPase (EC 7.2.2.9)
+	Cytochrome c oxidase (cbb3-type) subunit CcoN (EC 7.1.1.9)
+	Cytochrome c oxidase (cbb3-type) subunit CcoO (EC 7.1.1.9)
+	Cytochrome c oxidase (cbb3-type) subunit CcoP (EC 7.1.1.9)
+	Cytochrome c oxidase (cbb3-type) subunit CcoQ (EC 7.1.1.9)
+	Cytochrome cbb3 oxidase maturation protein CcoH
+	Pb2+/Cd2+/Zn2+/Hg2+-exporting P-type ATPase (EC 7.2.2.12)(EC 7.2.2.21)
+	Pb2+/Cd2+/Zn2+/Hg2+-exporting P-type ATPase (EC 7.2.2.12)(EC 7.2.2.21); Cu(2+)-exporting P-type ATPase (EC 7.2.2.9)
+	Repressor CsoR of the copZA operon
+	Type cbb3 cytochrome oxidase biogenesis protein CcoG, involved in Cu oxidation
+	Type cbb3 cytochrome oxidase biogenesis protein CcoI
+	Type cbb3 cytochrome oxidase biogenesis protein CcoI @ Cu(2+)-exporting P-type ATPase (EC 7.2.2.9)
+	Type cbb3 cytochrome oxidase biogenesis protein CcoS, involved in heme b insertion
+//
+>6	size=13
+	CRISPR-associated RecB family exonuclease Cas4
+	CRISPR-associated endonuclease Cas1
+	CRISPR-associated endonuclease Cas9
+	CRISPR-associated helicase Cas3
+	CRISPR-associated protein Cas2
+	CRISPR-associated protein Cas5
+	CRISPR-associated protein Cas5e
+	CRISPR-associated protein Cas8b/Csd1
+	CRISPR-associated protein Csd2/Csh2
+	CRISPR-associated protein Cse1
+	CRISPR-associated protein Cse2
+	CRISPR-associated protein Cse3
+	CRISPR-associated protein Cse4
+//
+>7	size=12
+	General secretion pathway protein C
+	General secretion pathway protein D
+	General secretion pathway protein E
+	General secretion pathway protein F
+	General secretion pathway protein G
+	General secretion pathway protein H
+	General secretion pathway protein I
+	General secretion pathway protein J
+	General secretion pathway protein K
+	General secretion pathway protein L
+	General secretion pathway protein M
+	General secretion pathway protein N
+//
+>8	size=10
+	Conjugative transfer protein TrbB
+	Conjugative transfer protein TrbC
+	Conjugative transfer protein TrbD
+	Conjugative transfer protein TrbE
+	Conjugative transfer protein TrbF
+	Conjugative transfer protein TrbG
+	Conjugative transfer protein TrbI
+	Conjugative transfer protein TrbJ
+	Conjugative transfer protein TrbK
+	Conjugative transfer protein TrbL
+//
+>9	size=10
+	Cyclic pyranopterin monophosphate synthase (EC 4.6.1.17)
+	GTP 3',8-cyclase (EC 4.1.99.22)
+	Molybdenum cofactor biosynthesis protein MoaB
+	Molybdenum cofactor guanylyltransferase (EC 2.7.7.77)
+	Molybdopterin adenylyltransferase (EC 2.7.7.75)
+	Molybdopterin molybdenumtransferase (EC 2.10.1.1)
+	Molybdopterin synthase catalytic subunit MoaE (EC 2.8.1.12)
+	Molybdopterin synthase sulfur carrier subunit
+	Molybdopterin-guanine dinucleotide biosynthesis protein MobB
+	Molybdopterin-synthase adenylyltransferase (EC 2.7.7.80)
+//
+>10	size=10
+	Dipeptide ABC transporter (EC 7.4.2.9), ATP-binding protein DppD
+	Dipeptide ABC transporter (EC 7.4.2.9), ATP-binding protein DppF
+	Dipeptide ABC transporter (EC 7.4.2.9), permease protein DppB
+	Dipeptide ABC transporter (EC 7.4.2.9), permease protein DppC
+	Dipeptide ABC transporter (EC 7.4.2.9), substrate-binding protein DppA
+	Oligopeptide ABC transporter (EC 7.4.2.6), ATP-binding protein OppD
+	Oligopeptide ABC transporter (EC 7.4.2.6), ATP-binding protein OppF
+	Oligopeptide ABC transporter (EC 7.4.2.6), permease protein OppB
+	Oligopeptide ABC transporter (EC 7.4.2.6), permease protein OppC
+	Oligopeptide ABC transporter (EC 7.4.2.6), substrate-binding protein OppA
+//
+>11	size=9
+	ABC transporter involved in cytochrome c biogenesis, ATPase component CcmA
+	ABC transporter involved in cytochrome c biogenesis, CcmB subunit
+	Class I apocytochrome chaperone CcmI
+	Cytochrome c heme lyase subunit CcmF
+	Cytochrome c heme lyase subunit CcmH
+	Cytochrome c-type biogenesis protein CcmE, heme chaperone
+	Heme exporter protein CcmC
+	Heme exporter protein CcmD
+	Thiol:disulfide interchange protein DsbE, cytochrome c biogenesis protein CcmG
+//

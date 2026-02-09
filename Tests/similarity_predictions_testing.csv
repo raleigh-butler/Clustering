@@ -1,0 +1,21 @@
+PROTEIN_FUNCTION,PREDICTED_CLUSTER,SIMILARITY_SCORE
+"""Cobalt ECF transporter, transmembrane component of energizing module CbiQ""",11,0.9467521
+Methylphosphotriester-DNA--protein-cysteine S-methyltransferase (EC 2.1.1.n11) / DNA-3-methyladenine glycosylase II (EC 3.2.2.21),31,0.94283885
+Ferrous iron-sensing transcriptional regulator FeoC,18,0.9574135
+Flagellar protein FlaG,7,0.96029085
+"""Flp pilus assembly protein, secretin RcpA""",35,0.95013225
+"""Succinate dehydrogenase (quinonol) Fumarate reductase (quinol), iron-sulfur subunit (EC 1.3.5.1)""",3,0.9490727
+"""Glycogen synthase, ADP-glucose transglucosylase (EC 2.4.1.21)""",9,0.94423795
+"""dTDP-glucose 4,6-dehydratase (EC 4.2.1.46)""",21,0.94690955
+Ribonucleotide reduction protein NrdI,32,0.9655493
+"""Glycerol-3-phosphate ABC transporter (EC 7.6.2.10), substrate-binding protein UgpB""",10,0.94761074
+Hemin uptake ring-cleaving oxygenase HmuS/ChuS,11,0.9718259
+IncF plasmid conjugative transfer pilus assembly protein TraL,35,0.9582851
+Ribulokinase (EC 2.7.1.16),23,0.9704389
+Serine transporter,20,0.9377088
+Tryptophanyl-tRNA synthetase (EC 6.1.1.2),23,0.9814188
+Lipoprotein-releasing system ATP-binding protein LolD,18,0.9366302
+MCE-family protein MceF,6,0.95942086
+Phosphomannomutase (EC 5.4.2.8),12,0.9794879
+Ton complex TonB subunit,11,0.95629644
+Response regulator NasT,18,0.9188559
